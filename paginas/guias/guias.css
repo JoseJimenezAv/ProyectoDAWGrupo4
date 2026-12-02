@@ -1,0 +1,61 @@
+.tarjeta-guia{
+    background-color: var(--cat-fondo-caja);
+    border: 1px solid var(--cat-borde);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: background-color .3s, border-color .3s;
+}
+
+.tarjeta-avatar{
+    height: 160px;
+    display: grid;
+    place-items: center;
+    background-color: var(--color-turquesa-oscuro);
+    color: var(--cat-titulo);
+    font-size: 64px;
+    font-weight: 600;
+}
+
+.tarjeta-cuerpo{
+    padding: 18px 16px 16px;
+}
+
+.tarjeta-cuerpo h3{
+    margin-bottom: 4px;
+    font-family: var(--fuente-titulos);
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--cat-titulo);
+}
+
+.especialidad{
+    margin-bottom: 14px;
+    font-family: var(--fuente-principal);
+    font-size: 12px;
+    color: var(--cat-texto);
+}
+
+.tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-height: 26px;
+    margin-bottom: 18px;
+}
+
+.tag{
+    padding: 5px 10px;
+    border-radius: 999px;
+    background-color: var(--cat-fondo-chip);
+    color: var(--cat-marca);
+    font-family: var(--fuente-principal);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.sin-resultados{
+    grid-column: 1 / -1;
+    text-align: center;
+    font-family: var(--fuente-principal);
+    color: var(--cat-texto);
+}
