@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Romero Cevallos Davis Jesús">
+    <title>Contacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"rel="stylesheet"/>
+    <link rel="stylesheet" href="../../globales/base.css">
+    <link rel="stylesheet" href="contacto.css">
+    <!-- CSS INTERNO -->
+    <style>
+        .contacto-intro h1 {
+            letter-spacing: -0.5px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-button">
+                <a href="../../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-compass preview-icon"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg>
+                    <span class="texto-logo">Viaje<b>EC</b></span>
+                </a>
+            </div>
+ 
+            <nav class="nav">
+                <a href="../../index.html" class="nav-inicio">Inicio</a> 
+                <a href="../catalogo/catalogo/catalogo.html" class="nav-catalogo">Catálogo</a>
+                <a href="../empresas/empresas.html" class="nav-empresas">Empresas</a>
+                <a href="../guias/guias.html" class="nav-guias">Guías</a>
+                <a href="../reseñas/reseñas.html" class="nav-reseñas">Reseñas</a>
+                <a href="../contacto/contacto.html" class="nav-contacto active">Contacto</a>
+                <button id="btn-luna">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon preview-icon"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+                </button>
+            </nav>
+        </div>
+
+    </header>
+
+    <main class="main">
+        <!-- PRESENTACION -->
+        <section class="contacto-intro">
+            <span>ESTAMOS PARA AYUDARTE</span>
+            <h1 style="text-align: center;">
+                Conversemos sobre tu próximo viaje
+            </h1>
+            <p>
+                Escríbenos y nuestro equipo responderá en menos de 24 horas laborables.
+            </p>
+        </section>
+
+        <!-- CONTENIDO DE CONTACTO -->
+        <section class="contacto-contenedor">
+            <!-- FORMULARIO -->
+            <div class="contacto-formulario">
+                <h2>Envíanos un mensaje</h2>
+                <p class="formulario-descripcion">
+                    Completa tus datos y cuéntanos cómo podemos ayudarte.
+                </p>
+                <form id="form-contacto" novalidate>
+                    <div class="formulario-fila">
+                        <div class="campo">
+                            <label for="nombre">Nombre completo</label>
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Tu nombre"
+                                minlength="3"
+                                maxlength="60">
+                            <small class="error-campo" id="error-nombre"></small>
+                        </div>
+                        <div class="campo">
+                            <label for="correo">Correo electrónico</label>
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="tucorreo@email.com">
+                            <small class="error-campo" id="error-correo"></small>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto">
+                            <option value="">Selecciona una opción</option>
+                            <option value="informacion">Información sobre servicios</option>
+                            <option value="reservas">Consultas sobre reservas</option>
+                            <option value="empresas">Registro de empresas</option>
+                            <option value="guias">Información sobre guías</option>
+                            <option value="problemas">Ayuda o inconvenientes</option>
+                            <option value="otros">Otros</option>
+                        </select>
+                        <small class="error-campo" id="error-asunto"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="3" minlength="10" maxlength="500" placeholder="¿En qué podemos ayudarte?"></textarea>
+                        <small class="error-campo" id="error-mensaje"></small>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">
+                        Enviar mensaje <span>➜</span>
+                    </button>
+
+                    <p id="mensaje-confirmacion" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <!-- INFORMACION DE CONTACTO -->
+            <div class="contacto-informacion">
+                <div class="tarjeta-contacto">
+                    <span class="contacto-subtitulo">CONTACTO DIRECTO</span>
+                    <h2>Siempre cerca de ti</h2>
+                    <div class="dato-contacto">
+                        <span class="icono-contacto">✉</span>
+                        <div>
+                            <h3>Correo electrónico</h3>
+                            <p>contacto@viajeec.com</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <span class="icono-contacto">☎</span>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+593 99 000 0000</p>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <span class="icono-contacto">⌖</span>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Ecuador</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PREGUNTAS FRECUENTES -->
+                <div class="preguntas-frecuentes" id="preguntas-frecuentes">
+                    <span class="contacto-subtitulo preguntas-titulo">
+                        PREGUNTAS FRECUENTES
+                    </span>
+
+                    <div class="lista-preguntas">
+                        <div class="pregunta">
+                            <button type="button" class="pregunta-boton" aria-expanded="false">
+                                ¿Cómo reservo una experiencia?
+                                <span class="signo-pregunta">+</span>
+                            </button>
+
+                            <div class="respuesta">
+                                <p>
+                                    Primero debes explorar nuestro catálogo,
+                                    seleccionar la experiencia que más te guste
+                                    y contactar directamente con la empresa para
+                                    consultar disponibilidad y realizar tu reserva.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pregunta">
+                            <button type="button" class="pregunta-boton" aria-expanded="false">
+                                ¿Los precios son finales?
+                                <span class="signo-pregunta">+</span>
+                            </button>
+
+                            <div class="respuesta">
+                                <p>
+                                    Los precios publicados son referenciales.
+                                    El valor final puede variar según el servicio,
+                                    la cantidad de personas y las condiciones de cada empresa.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pregunta">
+                            <button type="button" class="pregunta-boton" aria-expanded="false">
+                                ¿Cómo verifican a las empresas?
+                                <span class="signo-pregunta">+</span>
+                            </button>
+
+                            <div class="respuesta">
+                                <p>
+                                    Las empresas deben proporcionar información
+                                    sobre sus servicios y datos de contacto para
+                                    facilitar su identificación dentro de la plataforma.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="pregunta">
+                            <button type="button" class="pregunta-boton" aria-expanded="false">
+                                ¿Puedo cancelar una reserva?
+                                <span class="signo-pregunta">+</span>
+                            </button>
+
+                            <div class="respuesta">
+                                <p>
+                                    Las condiciones de cancelación dependen de cada empresa.
+                                    Te recomendamos comunicarte directamente con el proveedor
+                                    del servicio para conocer sus políticas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer" >
+        <div class="ftr-cont">
+            <div class="ftr-mas">
+                <div class="header-button">
+                        <a href="../../index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-compass preview-icon"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg>
+                            <span class="texto-logo">Viaje<b>EC</b></span>
+                        </a>
+                </div>
+                <p>Conectamos viajeros con experiencias auténticas creadas por emprendimientos ecuatorianos.</p>
+            </div>
+
+            <div class="ftr-explora">
+                <h4>Explora</h4>
+                <a href="../catalogo/catalogo/catalogo.html">Catálogo</a>
+                <a href="../empresas/empresas.html">Empresas</a>
+                <a href="../guias/guias.html">Guías locales</a>
+            </div>
+
+            <div class="ftr-ayuda">
+                <h4>Ayuda</h4>
+                <a href="contacto.html">Contacto</a>
+                <a href="contacto.html">Preguntas frecuentes</a>
+                <a href="#">Politica de privacidad</a>
+            </div>
+        </div>
+        <a href="../../paginas/login/login.html" class="administracion">Administración</a>
+    </footer>
+
+    <script src="contacto.js"></script>
+    <script src="../../globales/modoOscuro.js"></script>
+</body>
+</html>

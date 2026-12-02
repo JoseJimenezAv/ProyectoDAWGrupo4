@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Villon Iza Gary Alberto">
+    <title>Guias</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"rel="stylesheet"/>
+    <link rel="stylesheet" href="../../globales/base.css">
+    <link rel="stylesheet" href="guias.css">
+    <style>
+        /* PORTADA */
+        .portada-guia{
+            width: 100%;
+            min-height: 327px;
+            padding: 85px 24px 70px 24px;
+            background-color: var(--cat-fondo-portada);
+            border-bottom: 1px solid var(--cat-borde);
+        }
+
+        .contenedor-guia{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .contenedor-guia > h1{
+            max-width: 1291px;
+            min-height: 68px;
+            margin-bottom: 12px;
+            font-family: var(--fuente-titulos);
+            font-weight: 400;
+            font-size: 58px;
+            line-height: 68.4px;
+            letter-spacing: -2.61px;
+            color: var(--cat-titulo);
+        }
+
+        /* BOTONES DE FILTRO */
+        .filtro{
+            padding: 8px 16px;
+            border: 1px solid var(--cat-borde);
+            border-radius: 999px;
+            background-color: var(--cat-fondo-caja);
+            font-family: var(--fuente-principal);
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--cat-texto);
+            cursor: pointer;
+            transition: background-color .2s, color .2s, border-color .2s;
+        }
+
+        .filtro:hover{
+            border-color: var(--cat-marca);
+            color: var(--cat-marca);
+        }
+
+        .filtro.active{
+            background-color: var(--color-turquesa-oscuro);
+            border-color: var(--color-turquesa-oscuro);
+            color: var(--color-blanco);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-button">
+                <a href="../../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-compass preview-icon"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg>
+                    <span class="texto-logo">Viaje<b>EC</b></span>
+                </a>
+            </div>
+ 
+            <nav class="nav">
+                <a href="../../index.html" class="nav-inicio">Inicio</a> 
+                <a href="../catalogo/catalogo/catalogo.html" class="nav-catalogo">Catálogo</a>
+                <a href="../empresas/empresas.html" class="nav-empresas">Empresas</a>
+                <a href="../guias/guias.html" class="nav-guias active">Guías</a>
+                <a href="../reseñas/reseñas.html" class="nav-reseñas">Reseñas</a>
+                <a href="../contacto/contacto.html" class="nav-contacto">Contacto</a>
+                <button id="btn-luna">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon preview-icon"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+                </button>
+            </nav>
+        </div>
+
+    </header>
+
+    <main class="main">
+        <section class="portada-guia">
+            <div class="contenedor-guia">
+                <span style="font-family: var(--fuente-principal); font-weight: 800; font-size: 12px; line-height: 18px; letter-spacing: 1.92px; color: var(--cat-marca);">CONOCIMIENTO QUE TRANSFORMA</span>
+                <h1>Explora con quienes conocen cada sendero</h1>
+                <p style="max-width: 660px; min-height: 54px; font-family: var(--fuente-principal); font-weight: 400; font-size: 16px; line-height: 27.2px; color: var(--cat-titulo);">Guías certificados para descubrir historias, naturaleza y cultura con seguridad.</p>
+            </div>
+        </section>
+
+        <section class="guias-seccion" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px;">
+            <div class="filtros" id="filtros" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 40px;">
+                <button class="filtro active" data-idioma="todos">Todos</button>
+                <button class="filtro" data-idioma="espanol">Español</button>
+                <button class="filtro" data-idioma="ingles">Inglés</button>
+                <button class="filtro" data-idioma="kichwa">Kichwa</button>
+            </div>
+
+            <div class="grid-guias" id="gridGuias" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px;"></div>
+        </section>
+    </main>
+    
+    <footer class="footer" >
+        <div class="ftr-cont">
+            <div class="ftr-mas">
+                <div class="header-button">
+                        <a href="../../index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-compass preview-icon"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg>
+                            <span class="texto-logo">Viaje<b>EC</b></span>
+                        </a>
+                </div>
+                <p>Conectamos viajeros con experiencias auténticas creadas por emprendimientos ecuatorianos.</p>
+            </div>
+
+            <div class="ftr-explora">
+                <h4>Explora</h4>
+                <a href="../catalogo/catalogo/catalogo.html">Catálogo</a>
+                <a href="../empresas/empresas.html">Empresas</a>
+                <a href="guias.html">Guías locales</a>
+            </div>
+
+            <div class="ftr-ayuda">
+                <h4>Ayuda</h4>
+                <a href="../contacto/contacto.html">Contacto</a>
+                <a href="../contacto/contacto.html">Preguntas frecuentes</a>
+                <a href="#">Politica de privacidad</a>
+            </div>
+        </div>
+        <a href="../../paginas/login/login.html" class="administracion">Administración</a>
+    </footer>
+
+    <script src="../../globales/modoOscuro.js"></script>
+    <script src="guias.js"></script>
+</body>
+</html>
